@@ -95,7 +95,7 @@ To load it, rebuild the model with `build_lora_sam()` from `train_kvasir_lora.py
 
 Lokesh Pareek and Atulya Utkarsh, Shiv Nadar University.
 
-Full write-up: see `Group_21_Final_report.pdf`.
+Full write-up: see `report.pdf`.
 
 ## References
 
