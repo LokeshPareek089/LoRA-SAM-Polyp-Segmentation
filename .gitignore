@@ -1,0 +1,12 @@
+# Dataset (download separately, see README)
+Kvasir-SEG/
+
+# Model checkpoints (too large for GitHub)
+checkpoints/*.pth
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
