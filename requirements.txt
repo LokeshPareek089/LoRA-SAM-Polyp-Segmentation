@@ -1,0 +1,9 @@
+torch>=2.0   # report used 2.6.0+cu124 (Python 3.10)
+transformers>=4.35
+peft>=0.7
+numpy
+pillow
+tqdm
+# Needed only for plot_results.py
+pandas
+matplotlib
